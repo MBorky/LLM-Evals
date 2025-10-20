@@ -1,0 +1,17 @@
+# course config files
+*.yaml
+
+# gradle
+.gradle/
+build
+
+
+# idea config
+.idea
+
+# old stages
+/LLM Evals/*
+!/LLM Evals/task/
+/LLM Evals/task/*
+!/LLM Evals/task/main.py
+!/LLM Evals/task/smartphones.json
